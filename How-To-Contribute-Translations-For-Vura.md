@@ -1,0 +1,1 @@
+# How To Contribute Translations For Vura
